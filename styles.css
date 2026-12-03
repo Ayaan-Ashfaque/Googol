@@ -1,0 +1,46 @@
+.center{
+   display: flex;
+   justify-content:center;   
+}
+img{width:450px;}
+
+.links{
+    display:flex;
+    justify-content:right;
+}
+
+input{
+    border-radius: 10px;
+    outline:none;
+}
+
+
+
+                             
+.nav-button{
+    display: inline-block;
+    padding: 5px 12px;
+    border: 2px outset buttonborder;
+    background-color: buttonface;
+    color: buttontext;
+    text-decoration: none;
+    font: 11.3333px Arial;
+    border-radius: 5px;
+}
+
+
+.container{
+
+    display:grid;
+    grid-template-columns:200px 400px;
+    gap:15px;
+    align-items: center
+}
+
+.advanced-btn {
+    background-color: #4d90fe;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
