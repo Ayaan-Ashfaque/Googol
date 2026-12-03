@@ -1,8 +1,6 @@
 # Googol
 
-A simple Google-inspired search interface built with **HTML and CSS** as
-part of **Harvard's CS50 Web Programming with Python and JavaScript ---
-Project 0**.
+A simple Google-inspired search interface built with **HTML and CSS** .
 
 ## Overview
 
